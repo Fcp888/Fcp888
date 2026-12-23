@@ -21,7 +21,7 @@ I build small, focused, **zero-upload local utilities** — browser apps that ru
 | **[sheet-union](https://github.com/Fcp888/sheet-union)** | Merge messy Excel/CSV/TSV folders with header detection, alias mapping, side-by-side duplicate-group diff view, issue filters, Markdown summary & 3-sheet XLSX export | [Open](https://fcp888.github.io/sheet-union/) |
 | **[gha-lens](https://github.com/Fcp888/gha-lens)** | Offline GitHub Actions DAG visualizer, reusable workflow links, multi-workflow cost leaderboard, security/cost audit rules, YAML patches & PR Markdown summary | [Open](https://fcp888.github.io/gha-lens/) |
 | **[slide-print-lab](https://github.com/Fcp888/slide-print-lab)** | Turn dark lecture decks and uneven scans into printable handouts with per-page preset overrides, auto-crop, N-up/booklet imposition, and offline PWA cache | [Open](https://fcp888.github.io/slide-print-lab/) |
-| **[doc-ready-check](https://github.com/Fcp888/doc-ready-check)** | Pre-submission inspector & cleaner for DOCX/PPTX/XLSX/PDF (comments, notes, hidden slides/sheets, media size chart, in-place compression, Markdown summary) | [Open](https://fcp888.github.io/doc-ready-check/) |
+| **[doc-ready-check](https://github.com/Fcp888/doc-ready-check)** | Pre-submission inspector & cleaner for DOCX/PPTX/XLSX/PDF (comments, notes, hidden slides/sheets, embedded thumbnail removal, `w:rsids`, External Share preset, printable checklist) | [Open](https://fcp888.github.io/doc-ready-check/) |
 | **[roster-check](https://github.com/Fcp888/roster-check)** | Check student/team file submissions against a roster with per-group progress bars & filters, SHA-256 duplicate flags, Missing CSV, Markdown summary, renamed ZIPs & 4-sheet Excel | [Open](https://fcp888.github.io/roster-check/) |
 
 ## More Local CLI Tools
@@ -32,7 +32,7 @@ I build small, focused, **zero-upload local utilities** — browser apps that ru
 | **[livephoto-pair-check](https://github.com/Fcp888/livephoto-pair-check)** | Python 3.10+ (stdlib only) | Verify Apple Live Photo integrity & safely migrate paired assets (`copy-paired`, dry-run default) via pure-Python `ContentIdentifier` parsing (`JPEG`/`HEIC`/`MOV`, streaming `moov`) |
 | **[sqlite-copy-doctor](https://github.com/Fcp888/sqlite-copy-doctor)** | Python 3.10+ (stdlib only) | Audit stopped SQLite copies for missing `-wal` sidecars, WAL salt/checksum errors, and silent row-count loss with offline HTML report & frame strip |
 | **[video-timestamp-audit](https://github.com/Fcp888/video-timestamp-audit)** | Python 3.10+ · FFprobe | Spot hidden VFR, frame-interval drop spikes, and A/V offsets (`pts_time`, B-frame safe) with `--csv`, `-fps_mode cfr` snippet & SVG timeline HTML |
-| **[svg-theme-audit](https://github.com/Fcp888/svg-theme-audit)** | Node.js ≥22.13 | Catch dark-mode-invisible SVGs and failing light/dark CSS variables (WCAG 2.1, CSS Color 4 `hsl`/`oklch`, APCA Lc hint), export HTML/Markdown, and rollback `--fix` |
+| **[svg-theme-audit](https://github.com/Fcp888/svg-theme-audit)** | Node.js ≥22.13 | Catch dark-mode-invisible SVGs and failing light/dark CSS variables (WCAG 2.1, `oklch`, APCA Lc), `--sarif` 2.1.0, `--allow-color`, and rollback `--fix` (`currentColor` / `media-query`) |
 
 ---
 
