@@ -1,6 +1,6 @@
 # Hi, I'm Fcp888
 
-I build small, focused, **zero-upload local utilities** — browser apps that run offline in memory and zero-bloat CLI tools that touch only your machine. All 14 projects are MIT-licensed with automated tests and GitHub Actions CI.
+I build small, focused, **zero-upload local utilities** — browser apps that run offline in memory and zero-bloat CLI tools that touch only your machine. All 15 projects are MIT-licensed with automated tests and GitHub Actions CI.
 
 ## Featured Pillars
 
@@ -31,6 +31,7 @@ I build small, focused, **zero-upload local utilities** — browser apps that ru
 | **[winpath-doctor](https://github.com/Fcp888/winpath-doctor)** | Python 3.10+ (stdlib only) | Diagnose Windows `PATH`/`PATHEXT` shadowing, Store aliases, invisible Unicode control characters (`U+202A`), and `setx` limits with backup/rollback |
 | **[livephoto-pair-check](https://github.com/Fcp888/livephoto-pair-check)** | Python 3.10+ (stdlib only) | Verify Apple Live Photo integrity after Windows/NAS migration via pure-Python `ContentIdentifier` parsing (`JPEG`/`HEIC`/`MOV`, streaming `moov`) |
 | **[sqlite-copy-doctor](https://github.com/Fcp888/sqlite-copy-doctor)** | Python 3.10+ (stdlib only) | Audit stopped SQLite copies for missing `-wal` sidecars, WAL salt/checksum errors, and silent row-count loss via isolated temp-copy drills |
+| **[video-timestamp-audit](https://github.com/Fcp888/video-timestamp-audit)** | Python 3.10+ · FFprobe | Spot hidden VFR, frame-interval drop spikes, and A/V container offsets in presentation order (`pts_time`, B-frame safe) with SVG timeline HTML |
 | **[svg-theme-audit](https://github.com/Fcp888/svg-theme-audit)** | Node.js ≥22.13 | Catch dark-mode-invisible SVGs and failing light/dark CSS variables (WCAG 2.1, CSS Color 4 `hsl`/`oklch`, APCA Lc hint), export HTML/Markdown, and rollback `--fix` |
 
 ---
